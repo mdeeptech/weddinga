@@ -4,6 +4,7 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import useLocomotiveScroll from './hooks/useLocomotiveScroll'
 import Preloader from './components/Preloader'
 import Hero from './components/Hero'
+import IntroVideo from './components/IntroVideo'
 import MarqueeStrip from './components/MarqueeStrip'
 import Invitation from './components/Invitation'
 import CoupleStory from './components/CoupleStory'
@@ -58,6 +59,8 @@ export default function App() {
           {/* 1. Hero — Full-screen cinematic intro */}
           <Hero scrollContainer={scrollContainer} />
 
+          {/* Intro Video */}
+          <IntroVideo scrollContainer={scrollContainer} />
           {/* 2. Marquee — Festive scrolling text */}
           <MarqueeStrip />
 
